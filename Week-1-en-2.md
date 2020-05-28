@@ -12,8 +12,11 @@ Gedaan door: Stef
 [Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
 
 Actoren:	        Rechten:
+
 Super Admin:	        Aanpassingen controleren en doorvoeren, nieuwe accounts aanmaken, alles dat de admin kan.
+
 Admin:	                Site aanpassen, belangrijke meldingen plaatsen
+
 User/Gebruiker:	        Website bezoeken
 
 
