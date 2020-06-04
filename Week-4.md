@@ -1,10 +1,10 @@
-# Naam1
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+ Begonnen met het maken van de database en deze inrichten
 **Wat ga je vandaag doen?**
-
+ Verder met het aanmaken van de database en daarna met de login beginnen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+ Geen verwachtte opstakels
 
 # Quinten Leeflang 
 
