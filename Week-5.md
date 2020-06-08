@@ -14,12 +14,13 @@ Vandaag ga ik beginnen aan het login systeemnn
 Verwacht geen problemen
 
 
-## Naam2 
+## Quinten Leeflang
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Laravel aan de gang gekregen en het eerste begin gemaakt aan de contact pagina.
 **Wat ga je vandaag doen?**
-
+Hopelijk de contact pagina afmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen problemen
 
 
 ## Stef Zethof
