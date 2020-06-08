@@ -16,10 +16,15 @@ Verwacht geen problemen
 
 ## Quinten Leeflang
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Laravel aan de gang gekregen en het eerste begin gemaakt aan de contact pagina.
+
 **Wat ga je vandaag doen?**
+
 Hopelijk de contact pagina afmaken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 Ik verwacht geen problemen
 
 
