@@ -22,12 +22,19 @@ Verwacht geen problemen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-## Naam3
+## Stef Zethof
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik ben afgelopen tijd bezig geweest met laravel, een aantal dingen lukte nog niet helemaal dus daar ben ik bezig geweest dit te fixen. ik heb hierdoor nog niet zo veel aan project kunnen doen.
 
 **Wat ga je vandaag doen?**
 
+Ik ga vandaag verder met laravel fixen en hopelijk kan ik beginnen aan de homepagina samen met fabian en quinten
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+misschien heb ik nog wat moeite met laravel maar daar voor zal ik met mr boukiour contact op leggen
+
 
 
 # Donderdag
