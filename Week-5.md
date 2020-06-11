@@ -45,13 +45,19 @@ misschien heb ik nog wat moeite met laravel maar daar voor zal ik met mr boukiou
 
 # Donderdag
 
-## Naam1
+## Fabian van Lierop
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Was begonnen aan het login systeem, ben erachterr gekomen dat ik niet helemaal weet hoe dit zit dus ik was bezig met een tutorial volgen
 
 **Wat ga je vandaag doen?**
 
+Vandaag ga ik verder met het login systeem en hoop ik deze ook af te maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht nog geen problemen op het moment
 
 ## Quinten Leeflang 
 **Wat heb je sinds de vorige stand-up gedaan?**
