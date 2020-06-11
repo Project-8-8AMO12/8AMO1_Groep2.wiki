@@ -72,9 +72,15 @@ Overige problemen oplossen en de contact pagina eindelijk af maken
 
 Ik verwacht er geen, maar aangezien dit de vorige keer ook niet soepel verliep, probeer ik wel rekening te houden om evt van het weekend wat meer te doen.
 
-## Naam3
+## Stef Zethof
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik ben bezig geweest met laravel regelen op mn laptop en mijn pc, maar het lukt nog steeds niet helemaal
 
 **Wat ga je vandaag doen?**
 
+ik hoop vandaag het laravel probleem op te lossen en dan aan het project te werken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik heb al wat moeite met laravel maar daar kan ik fabian en quinten voor vragen als ik het echt niet meer begrijp.
