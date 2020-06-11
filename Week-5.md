@@ -56,7 +56,7 @@ misschien heb ik nog wat moeite met laravel maar daar voor zal ik met mr boukiou
 ## Quinten Leeflang 
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Ik ben bezig geweest met de contact pagina. Dit bleek alleen niet helemaal soepel te gaan aangezien mij computer niet meewerkte. Uiteindelijk maar tijdelijk opgegeven
+Ik ben bezig geweest met de contact pagina. Dit bleek alleen niet helemaal soepel te gaan aangezien mijn computer niet meewerkte. Uiteindelijk maar tijdelijk opgegeven om de problemen op mijn computer te fixen.
 
 **Wat ga je vandaag doen?**
 
