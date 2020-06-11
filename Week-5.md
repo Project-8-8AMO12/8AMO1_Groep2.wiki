@@ -53,13 +53,18 @@ misschien heb ik nog wat moeite met laravel maar daar voor zal ik met mr boukiou
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-## Naam2 
+## Quinten Leeflang 
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik ben bezig geweest met de contact pagina. Dit bleek alleen niet helemaal soepel te gaan aangezien mij computer niet meewerkte. Uiteindelijk maar tijdelijk opgegeven
 
 **Wat ga je vandaag doen?**
 
+Overige problemen oplossen en de contact pagina eindelijk af maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht er geen, maar aangezien dit de vorige keer ook niet soepel verliep, probeer ik wel rekening te houden om evt van het weekend wat meer te doen.
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
