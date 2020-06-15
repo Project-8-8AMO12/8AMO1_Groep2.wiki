@@ -13,12 +13,18 @@ Vandaag ga ik de login daadwerkelijk afmaken
 
 Misschien dat er een paar dingen niet lukken maar daar kom ik denk ik wel uit
 
-## Naam
+## Quinten Leeflang
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+De contact pagina praktisch gezien afgemaakt op wat kleine problemen na.
 
 **Wat ga je vandaag doen?**
 
+Ik zorg dat mijn ontwikkelomgeving in orde is op mijn laptop aangezien ik aankomende donderdag naar school zal gaan om daar te kunnen werken aan project.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Dit gaat misschien wel wat problemen veroorzaken aangezien ik mijn laptop niet heb aangeraakt de afgelopen weken. Ik heb enkel met mijn desktop gewerkt. Mijn laptop heeft allemaal half werkende (soms zelfs verkeerd geïnstalleerde)software die ik nu moet gaan fixen. Ik kan wel 100 manieren bedenken waar ik vast mee kan lopen. Ik heb er wel vertrouwen in dat ik er uit moet kunnen komen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
