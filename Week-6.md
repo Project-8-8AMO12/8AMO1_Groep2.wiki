@@ -26,12 +26,18 @@ Ik zorg dat mijn ontwikkelomgeving in orde is op mijn laptop aangezien ik aankom
 
 Dit gaat misschien wel wat problemen veroorzaken aangezien ik mijn laptop niet heb aangeraakt de afgelopen weken. Ik heb enkel met mijn desktop gewerkt. Mijn laptop heeft allemaal half werkende (soms zelfs verkeerd geïnstalleerde)software die ik nu moet gaan fixen. Ik kan wel 100 manieren bedenken waar ik vast mee kan lopen. Ik heb er wel vertrouwen in dat ik er uit moet kunnen komen.
 
-## Naam
+## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik heb afgelopen week het laravel probleem op kunnen lossen dus nu kan ik aan het project werken.
 
 **Wat ga je vandaag doen?**
 
+Ik ga kijken wat de andere ondertussen hebben gedaan en kijken waar ik nu aan kan gaan werken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik verwacht tot nu weinig problemen
 
 # Donderdag
 
