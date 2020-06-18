@@ -41,12 +41,19 @@ ik verwacht tot nu weinig problemen
 
 # Donderdag
 
-## Naam
+## Fabian van Lierop
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Vorige keer heb ik de login afgemaakt en hebben wij daarvan een review gehouden, nadat ik eenmaal alles in migrations veranderd had ipv de database zelf in sql maken werkte de login wel.
 
 **Wat ga je vandaag doen?**
 
+Vandaag ga ik een begin maken aan de account management pagina zodat er nieuwe accounts aangemaakt/verwijderd kunnen worden.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik heb nog echt geen idee hoe ik dit allemaal moet gaan doen dus ik zal denk ik een tutorial moeten gaan volgen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
