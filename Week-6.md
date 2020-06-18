@@ -62,9 +62,15 @@ Ik heb nog echt geen idee hoe ik dit allemaal moet gaan doen dus ik zal denk ik 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik heb nog wat kleine dingen gefixed met laravel op mijn laptop.
 
 **Wat ga je vandaag doen?**
 
+beginnen aan de homepagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee, en als ik ze krijg kan ik aan fabian dingen vragen
