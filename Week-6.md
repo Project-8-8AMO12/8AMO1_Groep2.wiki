@@ -55,13 +55,16 @@ Vandaag ga ik een begin maken aan de account management pagina zodat er nieuwe a
 
 Ik heb nog echt geen idee hoe ik dit allemaal moet gaan doen dus ik zal denk ik een tutorial moeten gaan volgen.
 
-## Naam
+## Quinten Leeflang
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Om heel erg eerlijk te zijn, niet ongelofelijk veel. Het zijn vooral problemen die later op zijn komen dagen die ik moest fixen. Waarvan ik er veel nog steeds niet heb gefixed
 **Wat ga je vandaag doen?**
 
+Aangezien ik vandaag op school zit, hoop ik dat ik mijn problemen makkelijk op te lossen zijn met behulp van een docent
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht best wel problemen aangezien ik die al veel had, dus ik ga van het ergste uit
 ## Stef
 **Wat heb je sinds de vorige stand-up gedaan?**
 
