@@ -13,10 +13,11 @@ Vandaag ga ik een nieuwe taak oppakken en met de rest van mijn groepje even een 
 
 Ik verwacht niet echt problemen
 
-## Quinten
+## Quinten Leeflang
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 Letterlijk alle problemen opgelost wat mijn laravel betreft. Mijn applicatie werkt nu zoals dit zou moeten. Dit heeft wel een complete herinstallatie van composer nodig gehad 
+
 **Wat ga je vandaag doen?**
 
 Daadwerkelijke vooruitgang boeken in het project. 
